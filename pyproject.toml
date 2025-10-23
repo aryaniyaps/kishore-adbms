@@ -1,0 +1,16 @@
+[project]
+name = "adbms-kishore"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "altair>=5.5.0",
+    "faker>=37.11.0",
+    "numpy>=2.3.4",
+    "pandas>=2.3.3",
+    "pydeck>=0.9.1",
+    "pymongo>=4.15.3",
+    "scikit-learn>=1.7.2",
+    "streamlit>=1.50.0",
+]
